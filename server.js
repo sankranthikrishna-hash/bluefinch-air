@@ -67,7 +67,7 @@ async function handle(req, res) {
       : '<p>Sign-in is coming soon.</p>';
     // Temporary test switcher. Delete it when DaVinci sign-in works.
     if (!customer && DEMO_LOGIN === 'true') {
-      body = '<p>Choose a test customer:</p><form method="post" action="/demo-login">' +
+      body = '<p>Pick a test customer:</p><form method="post" action="/demo-login">' +
         Object.entries(customers).map(([id, c]) => `<button name="id" value="${id}">${c.name}</button> `).join('') +
         '</form>';
     }
